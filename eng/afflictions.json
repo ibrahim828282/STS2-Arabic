@@ -1,0 +1,18 @@
+{
+  "BOUND.description": "يمكن لعب بطاقة [blue]1[/blue] فقط من البطاقات [gold]المقيّدة[/gold] كل دور. يزول [gold]التقييد[/gold] في نهاية الدور.",
+  "BOUND.extraCardText": "مقيّدة",
+  "BOUND.title": "مقيّدة",
+  "ENTANGLED.description": "تكلف {Amount:energyIcons()} إضافية.",
+  "ENTANGLED.extraCardText": "متشابكة",
+  "ENTANGLED.title": "متشابكة",
+  "GALVANIZED.description": "تلقَّ [blue]{Amount}[/blue] ضررًا عند لعب هذه البطاقة.",
+  "GALVANIZED.extraCardText": "تلقَّ {Amount} ضررًا.",
+  "GALVANIZED.title": "مكهربة",
+  "HEXED.description": "أضف [gold]أثيري[/gold] إلى هذه البطاقة.",
+  "HEXED.title": "ملعونة",
+  "RINGING.description": "لا يمكنك لعب إلا بطاقة [blue]1[/blue] في هذا الدور.",
+  "RINGING.extraCardText": "طنين.",
+  "RINGING.title": "طنين",
+  "SMOG.description": "لا يمكنك لعب [gold]مهارات[/gold] إضافية في هذا الدور. يزول في نهاية الدور.",
+  "SMOG.title": "ضباب دخاني"
+}

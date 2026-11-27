@@ -1,0 +1,11 @@
+{
+  "BLOCKED_BY_HOOK": "أنا مُعاق\nبسبب [red]{BlockingHook}[/red].",
+  "HAND_FULL": "لدي بطاقات كثيرة جدًا...",
+  "NOT_ENOUGH_ENERGY": "ليس لدي\nما يكفي من [red]الطاقة[/red].",
+  "NOT_ENOUGH_STARS": "ليس لدي\nما يكفي من [red]النجوم[/red].",
+  "NO_DRAW": "ليس لدي ما يكفي\nمن البطاقات للسحب.",
+  "NO_LIVING_ALLIES": "ليس لدي\nزملاء فريق.",
+  "OPEN_EMPTY_DISCARD": "كومة مهملاتي [red]فارغة[/red].",
+  "OPEN_EMPTY_DRAW": "كومة سحبي [red]فارغة[/red].",
+  "UNPLAYABLE": "لا أستطيع لعب\nهذه البطاقة."
+}

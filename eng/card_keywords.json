@@ -1,0 +1,16 @@
+{
+  "ETERNAL.description": "لا يمكن إزالتها أو تحويلها من [gold]رزمتك[/gold].",
+  "ETERNAL.title": "أبدي",
+  "ETHEREAL.description": "إذا كانت هذه البطاقة في [gold]يدك[/gold] في نهاية هذا الدور، [gold]تُستنفد[/gold].",
+  "ETHEREAL.title": "أثيري",
+  "EXHAUST.description": "تُزال حتى نهاية القتال.",
+  "EXHAUST.title": "استنفاد",
+  "INNATE.description": "ابدأ كل قتال وهذه البطاقة في [gold]يدك[/gold].",
+  "INNATE.title": "فطري",
+  "RETAIN.description": "البطاقات المحتفَظ بها لا تُرمى في نهاية الدور.",
+  "RETAIN.title": "احتفاظ",
+  "SLY.description": "إذا رُميت هذه البطاقة من [gold]يدك[/gold] قبل نهاية دورك، العبها مجانًا.",
+  "SLY.title": "مكر",
+  "UNPLAYABLE.description": "البطاقات غير القابلة للعب لا يمكن لعبها.",
+  "UNPLAYABLE.title": "غير قابلة للعب"
+}

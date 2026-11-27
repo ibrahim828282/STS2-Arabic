@@ -1,0 +1,9 @@
+{
+  "TO_DISCARD": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[gold]رميها[/gold].",
+  "TO_ENCHANT": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[purple]سحرها[/purple].",
+  "TO_EXHAUST": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[gold]استنفادها[/gold].",
+  "TO_REMOVE": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[gold]إزالتها[/gold].",
+  "TO_TRANSFORM": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[gold]تحويلها[/gold].",
+  "TO_UPGRADE": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لـ[gold]ترقيتها[/gold].",
+  "VIEW_UPGRADES": "عرض الترقيات"
+}

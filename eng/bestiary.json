@@ -1,0 +1,12 @@
+{
+  "ACTIONS.header": "الحركات",
+  "ACTION_NAME.attack": "هجوم",
+  "ACTION_NAME.cast": "إلقاء",
+  "ACTION_NAME.die": "موت",
+  "ACTION_NAME.hurt": "إصابة",
+  "ACTION_NAME.revive": "إحياء",
+  "ACTION_NAME.stun": "صعق",
+  "DESCRIPTION.placeholder": "المعلومات عن هذا الوحش لم تُكشف بعد...",
+  "LOCKED.monsterName": "مقفل",
+  "LOCKED.monsterTitle": "مقفل"
+}

@@ -1,0 +1,23 @@
+{
+  "ACKNOWLEDGE_BUTTON": "متابعة",
+  "EPOCH_INSPECT.chapterFormat": "الفصل {ChapterIndex} - {ChapterName}",
+  "EPOCH_INSPECT.closeButton": "إغلاق",
+  "EPOCH_INSPECT.continueButton": "متابعة",
+  "EPOCH_INSPECT.unlockButton": "فتح",
+  "PLACEHOLDER_PORTRAIT": "مؤقت",
+  "REMINDER_TEXT": "{RevealableEpochCount} {RevealableEpochCount:plural:حقبة تنتظر|حقب تنتظر} الكشف...",
+  "REVEAL_TIP_HEADER": "المتطلب",
+  "TUTORIAL_TEXT": "في [blue]الخط الزمني[/blue]، اكشف [gold]الحقب[/gold] لفتح بطاقات وآثار والمزيد...",
+  "UNLOCK_ANCIENT": "تم فتح قديم: دارف، المكتنز، سيظهر الآن في جولاتك القادمة...",
+  "UNLOCK_CARDS": "ستظهر البطاقات التالية في الجولات القادمة.",
+  "UNLOCK_CARDS_BANNER": "تم فتح بطاقات!",
+  "UNLOCK_CONFIRM": "تأكيد",
+  "UNLOCK_EPOCHS": "الخط الزمني يتّسع...",
+  "UNLOCK_POTIONS": "ستظهر الجرعات التالية في الجولات القادمة.",
+  "UNLOCK_POTIONS_BANNER": "تم فتح جرعات!",
+  "UNLOCK_RELICS": "ستظهر الآثار التالية في الجولات القادمة.",
+  "UNLOCK_RELICS_BANNER": "تم فتح آثار!",
+  "UNLOCK_TEXT.cards": "بطاقات مفتوحة: {Card1}، {Card2}، و{Card3}.",
+  "UNLOCK_TEXT.potions": "جرعات مفتوحة: {Potion1}، {Potion2}، و{Potion3}.",
+  "UNLOCK_TEXT.relics": "آثار مفتوحة: {Relic1}، {Relic2}، و{Relic3}."
+}

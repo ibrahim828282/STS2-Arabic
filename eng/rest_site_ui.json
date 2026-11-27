@@ -1,0 +1,21 @@
+{
+  "OPTION_CLONE.description": "انسخ كل البطاقات المسحورة بـ[gold]{EnchantmentName}[/gold].",
+  "OPTION_CLONE.name": "استنساخ",
+  "OPTION_COOK.description": "[gold]أزل[/gold] [blue]{Cards}[/blue] بطاقة من [gold]رزمتك[/gold] واكسب [green]{MaxHp}[/green] صحة قصوى.",
+  "OPTION_COOK.descriptionDisabled": "[red]تحتاج إلى بطاقتين قابلتين للإزالة على الأقل في رزمتك.[/red]",
+  "OPTION_COOK.name": "طهي",
+  "OPTION_DIG.description": "احفر بحثًا عن [gold]أثر[/gold].",
+  "OPTION_DIG.name": "حفر",
+  "OPTION_HATCH.description": "افقس [green]بيضة بيردونيس[/green] الخاصة بك.",
+  "OPTION_HATCH.name": "فقس",
+  "OPTION_HEAL.description": "استعد 30% من صحتك القصوى ({Heal}).{ExtraText}",
+  "OPTION_HEAL.name": "راحة",
+  "OPTION_LIFT.description": "ابدأ المعارك بـ+1 قوة. (متبقٍ {LiftsLeft})",
+  "OPTION_LIFT.name": "تدريب",
+  "OPTION_MEND.description": "عالج {HasTarget:{Name}|شخصًا آخر} بنسبة 30% من صحته القصوى{HasTarget: ({Heal})|}.",
+  "OPTION_MEND.name": "إسعاف",
+  "OPTION_SMITH.description": "[gold]رقِّ[/gold] {Count:plural:بطاقة|{} بطاقات} في [gold]رزمتك[/gold].",
+  "OPTION_SMITH.descriptionDisabled": "[red]ليس لديك بطاقات متاحة للترقية.[/red]",
+  "OPTION_SMITH.name": "حدادة",
+  "PROMPT": "ماذا عليّ أن أفعل؟"
+}

@@ -1,0 +1,6 @@
+{
+  "COMMON": "[gold][font_size=28][b]شائعة:[/b][/font_size][/gold] أكثر الجرعات تواجدًا في البرج.",
+  "RARE": "[gold][font_size=28][b]نادرة:[/b][/font_size][/gold] جرعات فريدة وقوية نادرًا ما تُرى.",
+  "SPECIAL": "[gold][font_size=28][b]خاصة:[/b][/font_size][/gold] جرعات يُحصل عليها من الأحداث أو تُصنع بطرق أخرى.",
+  "UNCOMMON": "[gold][font_size=28][b]غير شائعة:[/b][/font_size][/gold] جرعات أقوى تظهر أقل من الجرعات الشائعة."
+}
